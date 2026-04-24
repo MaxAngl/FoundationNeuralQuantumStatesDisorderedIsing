@@ -1,0 +1,15 @@
+Auto-selected checkpoint: state_980.nk
+/users/eleves-a/2024/max.anglade/Documents/NeuralNetworkQuantumStates/netket_pro/experiments/netket_foundational/_src/vqs/state.py:335: FutureWarning: Call to deprecated function 'check_chunk_size' (This function has been removed. People should be free to use the chunk size they prefer.)
+  check_chunk_size(n_samples, self.chunk_size)
+/users/eleves-a/2024/max.anglade/Documents/NeuralNetworkQuantumStates/netket_pro/experiments/netket_foundational/_src/vqs/state.py:409: FutureWarning: Call to deprecated function 'check_chunk_size' (This function has been removed. People should be free to use the chunk size they prefer.)
+  check_chunk_size(self.n_samples, chunk_size)
+/users/eleves-a/2024/max.anglade/Documents/NeuralNetworkQuantumStates/netket_pro/experiments/netket_foundational/_src/vqs/serialize.py:86: UserWarning: For performance reasons, we suggest to use a power-of-two chunk size.
+  new_vstate.chunk_size = state_dict["chunk_size"]
+✅ Modèle chargé depuis /users/eleves-a/2024/max.anglade/Documents/NeuralNetworkQuantumStates/Foundational/logs/run_L16_2026-04-18_15-33-04/state_980.nk
+Modèle: FoundationalInstance, L=16
+MC: 16384 samples, 256 chains, burn-in=100
+Échantillonnage Metropolis à 21 références...
+  h₀ = 0.800 : 16384 échantillons
+  h₀ = 0.820 : 16384 échantillons
+  h₀ = 0.840 : 16384 échantillons
+[2026-04-19T10:28:23.327] error: *** JOB 326 ON angleterre CANCELLED AT 2026-04-19T10:28:23 DUE to SIGNAL Terminated ***

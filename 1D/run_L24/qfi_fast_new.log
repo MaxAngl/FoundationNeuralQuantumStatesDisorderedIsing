@@ -1,0 +1,22 @@
+/users/eleves-a/2024/max.anglade/Documents/NeuralNetworkQuantumStates/netket_pro/experiments/netket_foundational/_src/vqs/state.py:335: FutureWarning: Call to deprecated function 'check_chunk_size' (This function has been removed. People should be free to use the chunk size they prefer.)
+  check_chunk_size(n_samples, self.chunk_size)
+/users/eleves-a/2024/max.anglade/Documents/NeuralNetworkQuantumStates/netket_pro/experiments/netket_foundational/_src/vqs/serialize.py:86: UserWarning: For performance reasons, we suggest to use a power-of-two chunk size.
+  new_vstate.chunk_size = state_dict["chunk_size"]
+/users/eleves-a/2024/max.anglade/Documents/NeuralNetworkQuantumStates/netket_pro/experiments/netket_foundational/_src/vqs/state.py:409: FutureWarning: Call to deprecated function 'check_chunk_size' (This function has been removed. People should be free to use the chunk size they prefer.)
+  check_chunk_size(self.n_samples, chunk_size)
+Model loaded, L=24
+Found 105 h0 sample files
+  [1/105] h0=0.3000 chi/N=6.794046
+  [10/105] h0=0.7500 chi/N=2.078455
+  [20/105] h0=0.8350 chi/N=4.965175
+  [30/105] h0=0.8850 chi/N=4.600568
+  [40/105] h0=0.9350 chi/N=4.413280
+  [50/105] h0=0.9850 chi/N=5.809788
+  [60/105] h0=1.0350 chi/N=5.698619
+  [70/105] h0=1.0850 chi/N=5.369866
+  [80/105] h0=1.1350 chi/N=4.188268
+  [90/105] h0=1.1850 chi/N=23.583217
+  [100/105] h0=1.3500 chi/N=2.568198
+
+Peak chi/N = 135.972089 at h0 = 0.9550
+Saved qfi_results.npz

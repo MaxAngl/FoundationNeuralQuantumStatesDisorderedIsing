@@ -1,0 +1,7 @@
+/users/eleves-a/2024/max.anglade/Documents/NeuralNetworkQuantumStates/netket_pro/experiments/netket_foundational/_src/vqs/state.py:335: FutureWarning: Call to deprecated function 'check_chunk_size' (This function has been removed. People should be free to use the chunk size they prefer.)
+  check_chunk_size(n_samples, self.chunk_size)
+/users/eleves-a/2024/max.anglade/Documents/NeuralNetworkQuantumStates/netket_pro/experiments/netket_foundational/_src/vqs/state.py:409: FutureWarning: Call to deprecated function 'check_chunk_size' (This function has been removed. People should be free to use the chunk size they prefer.)
+  check_chunk_size(self.n_samples, chunk_size)
+/users/eleves-a/2024/max.anglade/Documents/NeuralNetworkQuantumStates/netket_pro/experiments/netket_foundational/_src/vqs/serialize.py:86: UserWarning: For performance reasons, we suggest to use a power-of-two chunk size.
+  new_vstate.chunk_size = state_dict["chunk_size"]
+[2026-04-19T10:02:43.418] error: *** JOB 325 ON traquet CANCELLED AT 2026-04-19T10:02:43 DUE to SIGNAL Terminated ***
